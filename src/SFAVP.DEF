@@ -1,0 +1,36 @@
+; SFAVP.DLL
+LIBRARY SFAVP
+PROTMODE
+DESCRIPTION 'SFAVP.DLL'
+EXPORTS
+     BCC286_EXE
+     _DSPWIN
+     _INIT__SFAVP
+     _REDRAW
+     _BETOK
+     _CKHAND
+     _DRWCDS
+     _FACEV
+     _MAXPLR
+     _NUSERS
+     _SUITV
+     _VPSLR
+     _JACKPOT
+     _CLRVPP
+     _OTHVPP
+     _CURVPP
+     _DEAL
+     _DEALCARD
+     _PLAY
+     _RECEVT
+     _SHUFFLE
+     _UPDCTL
+     _UPDUSR
+     _VPHUP
+     _USRXST
+     _NEWDECK
+     _NEWVP
+     _VPRESET
+     _INITCS
+     _HDLREAD
+     _HDLWRITE

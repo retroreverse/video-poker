@@ -52,3 +52,7 @@ This full decompilation is shared solely for historical preservation, education,
 
 - **If you are the original rights holder and lost your source code:** You are completely free to take this reconstruction and make it your own.
 - **If you are the original rights holder and do not want this code hosted here:** Please contact me and I will gladly remove the reconstructed source code right away. If removed, I will replace it with a deterministic decompiler and script pipeline so that anyone who already owns an original binary can regenerate the code locally without needing an LLM—avoiding the wasted power, money, time, and hardware/energy cost of repeating the work.
+
+## SDK Prerequisites (NT Build)
+
+Worldgroup 3.x NT SDK import libraries (`wgserver.lib`, `galgsbl.lib`, `galme.lib`) are not redistributed in Git. Set `WG3_LIB` (or `WG3_SDK`) to your local Worldgroup 3.x NT SDK `lib/` directory—or generate them from your own `WGSERVER.DLL` / `GALGSBL.DLL` / `GALME.DLL` using Borland `IMPLIB.EXE`—before running `python3 build.py`.

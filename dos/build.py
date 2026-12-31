@@ -15,7 +15,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SRC = HERE.parent / 'src'
-RESEARCH = Path.home().joinpath('agent/dedos/research')
+RESEARCH = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research'
 SDK3 = Path.home().joinpath('agent/wgmod/wg312-recovery/older-cd/dos/unpacked/GALSRC')    # WG 3.00 DOS source CD
 WG = RESEARCH / 'wg200-patches'
 GAMES = Path.home().joinpath('Claude/ibw/bbs/software/MAJORBBS-WORLDGROUP/2 Modules/Games/Progressive Video Poker')

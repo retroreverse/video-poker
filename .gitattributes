@@ -1,0 +1,5 @@
+# Preserve raw CP437 / 8-bit DOS source bytes verbatim
+*.c -text
+*.C -text
+*.h -text
+*.H -text
